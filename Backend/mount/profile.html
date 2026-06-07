@@ -1,0 +1,28 @@
+<div class="profile_page">
+    <div class="profile_container">
+        <div class="profile_details">
+            <div class="profile_pic" hx-get="/profile_show" hx-target=".main_body" 
+            hx-swap="innerHTML show:window:top" hx-trigger="click">
+                <img src="person-circle.svg" class="pic">
+            </div>
+            <h4 class="profile_tag">
+                <diV>
+                   Guest
+                </diV>
+            </h4>
+            <hr>
+        </div>
+        <div class="profile_btn">
+            <div class="pointer" hx-get="/user" hx-target=".main_body" hx-swap="innerHTMl">Profile</div>
+            <div class="pointer">Chats</div>
+        </div>
+        <div class="profile_action">
+            <button class="login_profile_button" 
+            hx-get="\login_page" hx-target=".body_" hx-swap="innerHTMl">Login</button>
+            <button class="register_button"  
+            hx-get="\register_page" hx-target=".body_" hx-swap="innerHTMl">Register</button>
+        </div>
+    </div>
+    <div class="profile_background" 
+    hx-get="/empty" hx-target=".profile_page" hx-swap="outerHTML"></div>
+</div>

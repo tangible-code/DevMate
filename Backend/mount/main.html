@@ -1,0 +1,29 @@
+<div class="main_content">
+    <div class="main_head">
+        <nav class="main_navbar">
+            <button class="main_menu-btn" hx-get="/left_drawer" hx-target=".main_drawer" 
+            hx-swap="innerHTMl  transition:true"><img src="justify.svg" class="drawer_btn"></button>
+
+            <div class="main_nav_el">
+                <div class="main_logo">DevMate</div>
+                <div class="main_nav-btns">
+                    <div class="main_nav_links">
+                            <span class="nav_links home_btn" hx-trigger="click" 
+                            hx-get="/main_body" hx-target=".main_body" hx-swap="innerHTML show:window:top">Home</span>
+                            <span class="nav_links project_btn"  hx-trigger="click"
+                            hx-get="/projects" hx-target=".main_body" hx-swap="innerHTML show:window:top" >Project</span>
+                            <span class="nav_links forum_btn"  hx-trigger="click"
+                            hx-get="/discussion_page" hx-target=".main_body" hx-swap="innerHTML show:window:top">Forums</span>
+                    </div>
+    
+                    <button class="main_circle-btn" hx-get="/profile_page" hx-target=".body_" 
+                    hx-swap="afterbegin" ><img src="person-circle.svg" class="profile_btn"></button>
+                </div>
+            </div>
+        </nav>
+        <div class="main_drawer"></div>
+    </div>
+    <div class="main_body">
+    <div hx-trigger="load" hx-get="/main_body" hx-swap="outerHTML"></div>
+    </div>
+</div>

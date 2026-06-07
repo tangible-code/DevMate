@@ -1,0 +1,18 @@
+
+    <div class="login_body">
+        <div class="login_login-container">
+            <button class="login_circle-btn" hx-get="/main" hx-target=".body_">+</button>
+            <h2 class="login_h2">Login</h2>
+            <form hx-post="/login" hx-target=".body_" hx-swap="inherit">
+                <div class="login_input-group">
+                    <label class="login_label" for="email">Email</label>
+                    <input class="login_input" type="email" id="email" name="email" required>
+                </div>
+                <div class="login_input-group">
+                    <label class="login_label"for="password">Password</label>
+                    <input class="login_input" type="password" id="password" name="password" required>
+                </div>
+                <button class="login_button" type="submit">Login</button>
+            </form>
+        </div>
+    </div>

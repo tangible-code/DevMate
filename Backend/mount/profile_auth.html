@@ -1,0 +1,19 @@
+<div class="profile_page">
+    <div class="profile_container">
+        <div class="profile_details">
+            <div class="profile_pic"></div>
+            <h4 class="profile_tag">
+                <diV>
+                    Username: %s
+                </diV>
+            </h4>
+            <hr>
+        </div>
+        <div class="profile_action">
+            <button class="login_profile_button" 
+            hx-get="\logout" hx-target=".body_" hx-swap="innerHTMl">Logout</button>
+        </div>
+    </div>
+    <div class="profile_background" 
+    hx-get="/delete" hx-target=".profile_page" hx-swap="outerHTML"></div>
+</div>

@@ -1,0 +1,50 @@
+<div class="projects">
+    <div class="project_main">
+        <span class="project_action"><span><h2>My First Project</h2>
+            <div class="project_id">#P454454</div></span>
+            <div class="project_action_btns">
+                <button class="project_edit_btn" hx-get="/project_edit" hx-target=".main_body" hx-swap="innerHTMl"><i class="material-icons">mode_edit</i></button>
+                <button class="project_edit_btn"><i class="material-icons">share</i></button>
+            </div>
+        </span>
+        <div class="project_head">
+            <div class="project_details">
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    Curabitur pulvinar nibh vitae nulla ultrices, nec porta turpis tincidunt.
+                     Proin magna ante, mattis in eleifend vitae, rutrum eu arcu. Nulla a velit quam.</p>
+            </div>
+            <hr>
+            <div class="project_stats">
+                <div class="project_status">
+                    <div class="pstat"><h4>Status:</h4>Ongoing</div>
+                    <div class="pstat"><h4>Visibilty:</h4>Public</div>
+                    <div class="pstat"><h4>Completion:</h4>25%</div>
+                </div>
+                <div class="project_icons">
+                    <div class="project_stat"><span class="material-symbols-outlined" hx-trigger="click"
+                        hx-get="/member_notification" hx-swap="innerHTML" hx-target=".project_group">notifications</span><h4>Notification</h4></div>
+                <div class="project_stat"><span class="material-symbols-outlined" hx-trigger="click"
+                     hx-get="/member_request" hx-swap="innerHTML" hx-target=".project_group">email</span><h4>Requests</h4></div>
+                <div class="project_stat"><span class="material-symbols-outlined"
+                    hx-trigger="click"
+                     hx-get="/member" hx-swap="innerHTML" hx-target=".project_group">group</span><h4>Members</h4></div>
+            </div>
+            </div>
+        </div>
+        <div class="project_group">
+            <div hx-trigger="load"
+            hx-get="/member" hx-swap="outerHTML"></div>
+        </div>
+    </div>
+    <div class="project_right">
+        <div class="invite_form">
+            <h3>Invite A Member</h3>
+            <form>
+                <input type="text">
+                <input type="text">
+                <textarea></textarea>
+                <button>Send Invite</button>
+            </form>
+        </div>
+    </div>
+</div>

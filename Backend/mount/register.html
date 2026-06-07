@@ -1,0 +1,21 @@
+<div class="login_body">
+    <div class="login_login-container">
+        <button class="login_circle-btn" hx-get="/main" hx-target=".body_">+</button>
+        <h2 class="login_h2">Register</h2>
+        <form action="/register_github" method="get">
+            <button class="login_button git_btn"><i class='fab fa-github'></i></button>
+        </form>
+
+        <form hx-post="/register" hx-target=".body_" hx-swap="innerHTMl">
+            <div class="login_input-group">
+                <label class="login_label" for="username">Username</label>
+                <input class="login_input" type="email" id="email" name="email" required>
+            </div>
+            <div class="login_input-group">
+                <label class="login_label"for="password">Password</label>
+                <input class="login_input" type="password" id="password" name="password" required>
+            </div>
+            <button class="login_button" type="submit">Register</button>
+        </form>
+    </div>
+</div>

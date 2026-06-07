@@ -1,0 +1,20 @@
+<fieldset class="role_section {role}_div">
+    <legend class="role_section_legend"><h3>{role}</h3></legend>
+    <div class="role_section_btn_div">
+        <button class="material-symbols-outlined role_section_btn" 
+        hx-get="/empty" hx-target=".{role}_div" hx-swap="outerHTML">close</button>
+    </div>
+    <div class="role_tag_add_btn">
+        <label for="tag"><h4>Tags</h4></label>
+        <div class="role_tag_add_div">
+            <input class="project_tag {role}_tag" id="tag" name="tag" type="text">
+            <button class="project_role_btn" hx-get="/roletagadd" hx-target=".{role}_tags"
+            hx-swap="beforeend" hx-include=".{role}_tag">Add</button>
+        </div>
+    </div>
+    <div class="role_tags {role}_tags">
+        
+    </div>
+    <div hx-trigger="click from:.role_section_btn" hx-get="/empty"  hx-target=".{role}_cover" 
+                    hx-swap="outerHTML"></div>
+</fieldset>

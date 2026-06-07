@@ -1,0 +1,14 @@
+<div class="user">
+    <div class="user_option_bar">
+        <div class="user_title">Profile</div>
+        <hr>
+        <button hx-get="/profile_details" hx-swap="innerHTML show:window:top" hx-target=".user_main"><h3>Dashboard</h3></button>
+        <button hx-get="/profile_addprojects" hx-swap="innerHTML show:window:top" hx-target=".user_main"><h3>Add Projects</h3></button>
+        <button hx-get="/profile_myprojects" hx-swap="innerHTML show:window:top" hx-target=".user_main"><h3>My Projects</h3></button>
+        <button hx-get="/profile_chats" hx-swap="innerHTML show:window:top" hx-target=".user_main"><h3>Chat</h3></button>
+        <button hx-get="/profile_projects" hx-swap="innerHTML show:window:top" hx-target=".user_main"><h3>Projects</h3></button>
+    </div>
+    <div class="user_main">
+        <div hx-trigger="load" hx-get="/profile_details" hx-swap="innerHTML" hx-target=".user_main"></div>
+    </div>
+</div>

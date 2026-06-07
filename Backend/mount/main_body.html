@@ -1,0 +1,103 @@
+<div class="body">
+<div class="main_content_body">
+    <div class="intro_container section_container">
+        <div class="main_idea poppins-semibold">
+        <h2>FIND LIKE MINDED PEOPLE TO <u class="poppins-extrabold">COLLABORATE</u></h2>
+        <h2 align="center"><u class="poppins-extrabold">SHARE</u> YOUR NEXT BIG IDEA</h2>
+        </div>
+        <div class="main_description poppins-semibold">
+            <h3>Platform where college students can share ideas, find like-minded partners,</h3> 
+            <h3 align="center">and collaborate on projects to bring their ideas to life</h3>
+        </div>
+        <button class="start-btn" hx-get="\register_page" hx-target=".body_" hx-swap="innerHTMl">Get Started</button>
+    </div>
+
+    <div class="about_container section_container" id="about">
+        <h3 align="center" class="about-header poppins-bold">About</h3>
+        <p class="about-paragraph poppins-extralight">
+            The website connects college students passionate about their projects 
+            with those seeking collaboration. It allows users to share ideas, 
+            find partners with complementary skills, and work together to bring projects to life.
+        </p>
+        <div class="features">
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-users"></i></div>
+                <h3 class="feature-title">Connect</h3>
+                <div class="feature-descritpion poppins-light">Connect with 
+                    like-minded students who share your passion and have complementary skills.</div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-code"></i></div>
+                <h3 class="feature-title">Build</h3>
+                <div class="feature-descritpion poppins-light">Build your project while collaborating with like-minded
+                    people and contributing to other projects.</div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-book-open"></i></div>
+                <h3 class="feature-title">Learn</h3>
+                <div class="feature-descritpion poppins-light">Learn to work with others, collaborate, and 
+                    develop your skills with like-minded and skilled people.</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="succesfull_container section_container" id="successfull">
+        <h3 align="center" class="about-header">Some Succesfull Projects</h3>
+        <div class="succesfull_projects">
+            <div class="row" hx-trigger="load" hx-get="/project/popular?row=1" hx-swap="innerHTML">
+                
+            </div>
+            <div class="row" hx-trigger="load" hx-get="/project/popular?row=2" hx-swap="innerHTML">
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div class="footer_container section_container">
+        <div class="footer_logo">
+            <h1>DevMate</h1>
+            <p>Collabortation with satisfaction</p>
+            <div class="socials">
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-linkedin-in"></i>
+                <i class="fab fa-instagram"></i>
+            </div>
+        </div>
+        <div class="footer_links">
+            <div class="about_us">
+                <h2 class="footer_title_style">About Us</h2>
+                <ul class="no_decoration list_style">
+                    <li><a href="#about">About</a></li>
+                    <li>Team</li>
+                    <li><a href="#successfull">Success Projects</a></li>
+                    <li><div class="pointer" hx-trigger="click"
+                        hx-get="/discussion_page" hx-target=".main_body" hx-swap="innerHTML">Forum</div></li>
+                </ul>
+            </div>
+            <div class="support">
+                <h2  class="footer_title_style">Support</h2>
+                <ul class="no_decoration list_style">
+                    <li>FAQ</li>
+                    <li>Contribute</li>
+                    <li>Contanct Us</li>
+                </ul>
+            </div>
+            <div class="legal">
+                <h2  class="footer_title_style">Legal</h2>
+                <ul class="no_decoration list_style">
+                    <li>Terms</li>
+                    <li>Privacy</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+        <hr class="copyright_hr">
+        <p align="center">&copy; 2025 DevMate. All rights reserved.</p>
+    </div>
+</footer>
+</div>

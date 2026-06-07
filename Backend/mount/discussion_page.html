@@ -1,0 +1,183 @@
+<div hx-trigger="load" hx-target=".left_drawer" 
+hx-swap="outerHTML  swap:1s" hx-get="\delete"></div>
+<div class="discussion_body">
+    <div class="discussion_left">
+        <div class="discussion_info">
+            <h1 class="discussion_info_title .poppins-bold">Discussion Forum</h1>
+            <p class="discussion_info_para .poppins-semibold">Join the conversation on a variety of topics. Connect, share ideas, and engage in lively
+            discussion with fellow members in this versatile and inclusive space.</p>
+        </div>
+        <div class="search_box">
+            <input class="search_bar" type="search"
+           name="search" placeholder="Search"
+           hx-post="/search_thread"
+           hx-trigger="input changed delay:500ms, keyup[key=='Enter'], load"
+           hx-target=".discussion_content"
+           hx-indicator=".htmx-indicator">
+           <button class="search_btn">Search</button>
+        </div>
+        <div class="advance_box">
+            <select class="select_bar">
+                <option>Trending</option>
+                <option>Most Recent</option>
+                <option>My Questions</option>
+            </select>
+            <button class="ask_btn">Ask Question</button>
+        </div>
+        <div class="discussion_content">
+            <div class='discussion_thread' hx-get='/thread/?thread=1'
+                hx-trigger='revealed' hx-swap='afterend'>
+                <div class="top">
+                    <h2 class="thread_title" hx-get="/page" hx-swap="innerHTML show:window:top"
+                    hx-target=".discussion_left">
+                        First Project Thread
+                    </h2>
+                    <div class="thread_tags">
+                        <div class="html_tag tags">HTML</div>
+                        <div class="react_tag tags">REACT</div>
+                    </div>
+                </div>
+                <div class="thread_info">
+                    <div class="views"><span>Views: 2k</span></div>
+                    <div class="thread_details">
+                       <div class="details_row">
+                        <div class="details_column">
+                            <span>Mar 31 2025, 11:00 AM</span>
+                            <h4><span>Admin</span></h4>
+                        </div>
+                        <img class="profile_icon" src="person-circle.svg">
+                    </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class='discussion_thread'>
+                <div class="top">
+                    <h2 class="thread_title">
+                        First Project Thread
+                    </h2>
+                    <div class="thread_tags">
+                        <div class="html_tag tags">HTML</div>
+                        <div class="react_tag tags">REACT</div>
+                    </div>
+                </div>
+                <div class="thread_info">
+                    <div class="views"><span>Views: 2k</span></div>
+                    <div class="thread_details">
+                       <div class="details_row">
+                        <div class="details_column">
+                            <span>Mar 31 2025, 11:00 AM</span>
+                            <h4><span>Admin</span></h4>
+                        </div>
+                        <img class="profile_icon" src="person-circle.svg">
+                    </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+    <div class="discussion_right">
+        <h1 class="discussion_info_title_right .poppins-bold">Hot Today</h1>
+
+        <div class="discussion_hot">
+            <div class='discussion_thread'>
+                <div class="top">
+                    <h2 class="thread_title">
+                        First Project Thread
+                    </h2>
+                    <div class="thread_tags">
+                        <div class="html_tag tags">HTML</div>
+                        <div class="react_tag tags">REACT</div>
+                    </div>
+                </div>
+                <div class="thread_info">
+                    <div class="views"><span>Views: 2k</span></div>
+                    <div class="thread_details">
+                       <div class="details_row">
+                        <div class="details_column">
+                            <span>Mar 31 2025, 11:00 AM</span>
+                            <h4><span>Admin</span></h4>
+                        </div>
+                        <img class="profile_icon" src="person-circle.svg">
+                    </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class='discussion_thread'>
+                <div class="top">
+                    <h2 class="thread_title">
+                        First Project Thread
+                    </h2>
+                    <div class="thread_tags">
+                        <div class="html_tag tags">HTML</div>
+                        <div class="react_tag tags">REACT</div>
+                    </div>
+                </div>
+                <div class="thread_info">
+                    <div class="views"><span>Views: 2k</span></div>
+                    <div class="thread_details">
+                       <div class="details_row">
+                        <div class="details_column">
+                            <span>Mar 31 2025, 11:00 AM</span>
+                            <h4><span>Admin</span></h4>
+                        </div>
+                        <img class="profile_icon" src="person-circle.svg">
+                    </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class='discussion_thread'>
+                <div class="top">
+                    <h2 class="thread_title">
+                        First Project Thread
+                    </h2>
+                    <div class="thread_tags">
+                        <div class="html_tag tags">HTML</div>
+                        <div class="react_tag tags">REACT</div>
+                    </div>
+                </div>
+                <div class="thread_info">
+                    <div class="views"><span>Views: 2k</span></div>
+                    <div class="thread_details">
+                       <div class="details_row">
+                        <div class="details_column">
+                            <span>Mar 31 2025, 11:00 AM</span>
+                            <h4><span>Admin</span></h4>
+                        </div>
+                        <img class="profile_icon" src="person-circle.svg">
+                    </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class='discussion_thread'>
+                <div class="top">
+                    <h2 class="thread_title">
+                        First Project Thread
+                    </h2>
+                    <div class="thread_tags">
+                        <div class="html_tag tags">HTML</div>
+                        <div class="react_tag tags">REACT</div>
+                    </div>
+                </div>
+                
+                <div class="thread_info">
+                    <div class="views"><span>Views: 2k</span></div>
+                    <div class="thread_details">
+                       <div class="details_row">
+                        <div class="details_column">
+                            <span>Mar 31 2025, 11:00 AM</span>
+                            <h4><span>Admin</span></h4>
+                        </div>
+                        <img class="profile_icon" src="person-circle.svg">
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

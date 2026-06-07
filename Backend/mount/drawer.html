@@ -1,0 +1,12 @@
+<div class="left_drawer slide-it-in">
+    <button class="main_drawer-btn" hx-target=".left_drawer" 
+            hx-swap="outerHTML  swap:1s" hx-get="\empty"><img src="x.svg" class="close_btn"></button>
+    <div class="left_drawer_list">
+        <button class="login_profile_button" 
+            hx-get="\main_body" hx-target=".main_body" hx-swap="innerHTMl">Home</button>
+        <button class="login_profile_button" 
+        hx-get="/projects" hx-target=".main_body" hx-swap="innerHTMl">Projects</button>
+            <button class="login_profile_button" 
+            hx-get="\discussion_page" hx-target=".main_body" hx-swap="innerHTMl">Discussion</button>
+    </div>
+</div>

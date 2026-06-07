@@ -1,0 +1,22 @@
+<div class="user_profile_show">
+    <div class="user_show_head">
+        <div class="user_profile user_section">
+            <img class="user_pic" src="person-circle.svg">
+            <div class="user_profile_details">
+            <h3>Admin</h3>
+            <h4>Admin</h4>
+            </div>
+        </div>
+        <div class="user_show_action_btns">
+            <button class="show_action_btn no_style_btn" hx-get="/user_request"
+            hx-target=".user_show_body" hx-swap="innerHTML">Request</button>
+            <button class="show_action_btn no_style_btn" hx-get="/user_skills"
+            hx-target=".user_show_body" hx-swap="innerHTML">Skills</button>
+            <button class="show_action_btn no_style_btn" hx-get="/user_message"
+            hx-target=".user_show_body" hx-swap="innerHTML">Message</button>
+            <button class="show_action_btn no_style_btn" hx-get="/user_block"
+            hx-target=".user_show_body" hx-swap="innerHTML">Block</button>
+        </div>
+    </div>
+    <div class="user_show_body"></div>
+</div>

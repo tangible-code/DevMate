@@ -1,0 +1,44 @@
+<div class="user_form_container">
+    <div class="user_form">
+        <div class="user_form_exit_btn">
+            <button class="material-symbols-outlined role_section_btn" hx-get="/empty" 
+            hx-swap="outerHTML" hx-target=".user_form_container">close</button>
+        </div>
+        <form>
+            <div class="user_name_div">
+                <div class="user_div">
+                    <label>First Name</label>
+                    <input type="text">
+                </div>
+                <div class="user_div">
+                    <label>User ID</label>
+                    <input type="text">
+                </div>
+            </div>
+
+            <div class="user_div">
+                <label>Joined Date</label>
+                <input type="date">
+            </div>
+
+            <div class="user_div">
+                <label>Email</label>
+                <input type="email">
+            </div>
+
+            <div class="user_div">
+                <label>Number of Projects</label>
+                <input type="number">
+            </div>
+
+            <div class="user_div">
+                <label>Role</label>
+                <input type="text">
+            </div>
+
+            <div class="user_form_action_btn user_div">
+                <button>Save Changes</button>
+            </div>
+        </form>
+    </div>
+</div>
